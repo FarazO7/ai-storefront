@@ -467,3 +467,8 @@ Production build, headless Chrome:
 - The 12 test cases passed, with latencies from 0.4 to 9.2 seconds.
 - The four widths (36 page checks), the keyboard, reduced-motion and contrast passes, and the Phase 4 page checks gave the same results as locally.
 - The testimonial dialog and the share button behave the same as locally.
+
+## 2026-12-02 — Generic name in the break-even line
+
+- **Change:** at the user's request, the editor's break-even line no longer names SuperProfile. It now reads "About N sales a month at this price would cover a ₹499 monthly creator plan, after a 5% platform fee". The numbers and the formula are unchanged.
+- **Not changed:** no other text on the site named it. The name stays only in code comments and an unused field in `lib/pricing.ts`, and in older entries of this log.

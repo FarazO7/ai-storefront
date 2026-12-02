@@ -99,7 +99,7 @@ export function EditorNotes({ product, taps }: { product: ViewProduct; taps?: nu
         </p>
       )}
       <p>
-        About {sales} {sales === 1 ? "sale" : "sales"} a month at this price would cover SuperProfile&apos;s {rupees(CREATOR_PLAN_MONTHLY_RUPEES)} Creator plan, after its 5% fee.
+        About {sales} {sales === 1 ? "sale" : "sales"} a month at this price would cover a {rupees(CREATOR_PLAN_MONTHLY_RUPEES)} monthly creator plan, after a 5% platform fee.
       </p>
       <details className="group/why">
         {/* Ink, not accent blue: blue text on the grey box is under 4.5:1. */}

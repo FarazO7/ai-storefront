@@ -14,7 +14,7 @@ A mobile-first web app for Indian creators who are new to selling online. You wr
 - **On the edit link only:**
   - interest taps per product
   - "Why this price": the research range and examples behind each price
-  - a break-even line ("About N sales a month at this price would cover SuperProfile's ₹499 Creator plan, after its 5% fee")
+  - a break-even line ("About N sales a month at this price would cover a ₹499 monthly creator plan, after a 5% platform fee")
   - a "Ready to sell" checklist written on demand: sales tips, tracking notes and draft policies
 
 ## How the AI part works
